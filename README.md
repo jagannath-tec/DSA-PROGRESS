@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/jagannath-tec/DSA-PROGRESS/tree/master/0125-valid-palindrome) |
 | [3110-score-of-a-string](https://github.com/jagannath-tec/DSA-PROGRESS/tree/master/3110-score-of-a-string) |
 ## Array
 |  |
@@ -66,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/jagannath-tec/DSA-PROGRESS/tree/master/0054-spiral-matrix) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/jagannath-tec/DSA-PROGRESS/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
